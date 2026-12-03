@@ -24,6 +24,7 @@ export const metadata: Metadata = {
   description: 'Archió is a consultancy-led interior design studio in Dubai for residential, commercial, mixed-use and landscape projects.',
   openGraph: { type: 'website', siteName: 'Archió Interior Design Studio', locale: 'en_AE', images: ['/images/projects/dubai-marina-residence/main-bedroom.webp'] },
   twitter: { card: 'summary_large_image' },
+  verification: { google: 'oRkNKcF0WpU45JN5FJSXg_WZi07PV7VpCyVZGIuPqps' }, // Google Search Console ownership (public value, not a secret)
 };
 
 export const viewport: Viewport = { themeColor: '#4C1114' };
